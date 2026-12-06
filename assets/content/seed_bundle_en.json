@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026.10.13.220000",
+  "version": "2026.12.06.120041",
   "language": "en",
-  "generatedAt": "2026-10-13T22:00:00.000000Z",
+  "generatedAt": "2026-12-06T12:00:41.280576Z",
   "history": [
     {
       "id": "history.cypherpunk-manifesto",
@@ -10151,11 +10151,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "fc2216002dc1c366573be6658b920a65a4a83e4f",
+        "upstreamSha": "f89febdbf52fc110706773cd74b2426b23552e74",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0003.md"
       }
     },
@@ -10693,11 +10693,11 @@
         "code.bip.21"
       ],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "d7d71fa34d3b1452b7a20ce1eeb1fdcef2f933cd",
+        "upstreamSha": "9075d21495d66964435c9766abd1d7454e47b1f6",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0020.mediawiki"
       }
     },
@@ -10816,11 +10816,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "f2bb7d108a537cbff98a591d28d3a6e5ef60d6dc",
+        "upstreamSha": "0ca7f3ade8381c0a170d85d79836ca58f6639c07",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0023.mediawiki"
       }
     },
@@ -11016,11 +11016,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "b7bfb45f0a66abdffe698ba053f91dc5641e4826",
+        "upstreamSha": "2924fdb920a7c80d40a6a065f22c130ae97642a1",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki"
       }
     },
@@ -11096,11 +11096,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "3f3c8713ebbe3d35daa6cbe935835328e40b00da",
+        "upstreamSha": "49139ea391f5df750bf5443c82cd5e02b3e0ad08",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0036.mediawiki"
       }
     },
@@ -11711,11 +11711,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "826f39f91f49f0b9db576018d611a1d7734679cc",
+        "upstreamSha": "281826082ba03e9878c710ede261d276b42d26e3",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0054.md"
       }
     },
@@ -11751,11 +11751,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "b5f8c387bd8465343ee1716fd5ceb2d30867b120",
+        "upstreamSha": "ac4e20797a28e34a6f7d37bc77674c3236a536af",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0060.mediawiki"
       }
     },
@@ -12278,11 +12278,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "0a2b35c82650bae8252fca5b2bc2bbb6ddab8ab9",
+        "upstreamSha": "11eace60ff324771ca292be40bda3419cb0aafa0",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0075.mediawiki"
       }
     },
@@ -12353,11 +12353,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "782737322e933abe690ba4bddcf04563df7e8a0d",
+        "upstreamSha": "2899afc2e6d73c83f66566961bd178fd8b3dd169",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki"
       }
     },
@@ -12578,11 +12578,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "c6a7d2b8f3e6603c2c273c857bda95d68375ed34",
+        "upstreamSha": "a50c523610e9be9f02e95fc8172a4de641737c1c",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki"
       }
     },
@@ -12634,7 +12634,7 @@
       "authors": [
         "Robert Spigler"
       ],
-      "createdAt": "2020-03-11",
+      "createdAt": "2021-05-14",
       "summaryMarkdown": "BIP 87 specifies the derivation path `m/87’/0’/0’` for multisignature wallets using BIP 32. Unlike the m/45’ path from BIP 45, BIP 87 adds a purpose code (87’) and deeper hierarchy to support multiple multisig accounts from a single seed.\n\nThe BIP addresses the need for a standard multisig derivation scheme enabling recovery from seed phrases alone, extending the BIP 44 pattern into multisig territory.",
       "impactMarkdown": "BIP 87 has been adopted by multisig-specialized wallets including Casa and Specter, providing a foundation for interoperable multisig wallet recovery.",
       "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0087.mediawiki",
@@ -12652,11 +12652,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "440ad2a1b9e202792001c4717aec49ad3babd398",
+        "upstreamSha": "aa1bb2276de357cf8f341b8293a162cb65ed4a03",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0087.mediawiki"
       }
     },
@@ -12896,7 +12896,7 @@
       "language": "en",
       "title": "Testnet 5",
       "summary": "BIP 95 introduces Testnet 5, a new test network designed to replace Testnet 4 by removing the difficulty exception rule and enforcing BIP 54 consensus rules from block 1.",
-      "status": "draft",
+      "status": "deployed",
       "category": "applications",
       "authors": [
         "Pol Espinasa",
@@ -12909,7 +12909,7 @@
       "tags": [
         "BIP",
         "Applications",
-        "Draft"
+        "Deployed"
       ],
       "sources": [
         {
@@ -12919,11 +12919,17 @@
         }
       ],
       "related": [],
-      "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "statusHistory": [
+        {
+          "date": "2026-12-06",
+          "status": "deployed",
+          "note": "Status observed as Deployed in bitcoin/bips."
+        }
+      ],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
-        "upstreamSha": "12dc04a1eb7c3a85f9471506e8f23692d7d2ed79",
+        "upstreamSha": "d8f1b7957e6a429669ccdca21c88decf786c94c2",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0095.md",
         "generatedAt": "2026-10-13T00:08:19.961321Z",
         "needsReview": false
@@ -14444,6 +14450,46 @@
       }
     },
     {
+      "id": "code.bip.139",
+      "number": 139,
+      "language": "en",
+      "title": "Wallet Metadata Export Format",
+      "summary": "BIP 139 defines a standardized JSON-based format for exporting and importing wallet metadata, including accounts, descriptors, signers, and transaction history, to facilitate interoperability between different Bitcoin wallet applications.",
+      "status": "draft",
+      "category": "applications",
+      "authors": [
+        "Pyth"
+      ],
+      "createdAt": "2026-05-11",
+      "summaryMarkdown": "BIP 139 proposes a standardized JSON-based file format for exporting and importing wallet metadata. It aims to reduce vendor lock-in by enabling users to migrate data—such as accounts, descriptors, key information, signers, labels, and transaction history—between different wallet applications. The specification utilizes a companion field registry to allow for extensibility without requiring frequent updates to the core BIP.",
+      "impactMarkdown": "The proposal provides a structured, vendor-neutral method for wallet data migration. By defining a common schema for wallet state, it allows developers to implement import/export features that are compatible with other compliant wallets, potentially reducing the manual effort required for users to switch between software.",
+      "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0139.md",
+      "tags": [
+        "BIP",
+        "Applications",
+        "Draft"
+      ],
+      "sources": [
+        {
+          "title": "BIP 139",
+          "url": "https://github.com/bitcoin/bips/blob/master/bip-0139.md",
+          "author": "Bitcoin BIPs"
+        }
+      ],
+      "related": [],
+      "statusHistory": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "1a96f0e8fb1dba29667fb3df3cb106d56bfa8da1",
+        "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0139.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
       "id": "code.bip.140",
       "number": 140,
       "language": "en",
@@ -15300,11 +15346,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "ecaa5d127fdcd257dde8b119f78729841946121b",
+        "upstreamSha": "f33541b47dfbb9dc895895bf9fa391767f486ab2",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki"
       }
     },
@@ -15832,11 +15878,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "66fd047f6783c76e9e6ec938218349f4fb967c60",
+        "upstreamSha": "f41f2334516819b7b824c21231f987449630f105",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0322.mediawiki"
       }
     },
@@ -15923,7 +15969,7 @@
       "language": "en",
       "title": "Signet",
       "summary": "Defines Signet, a test network with centralized block signing for more reliable Bitcoin testing.",
-      "status": "complete",
+      "status": "deployed",
       "category": "applications",
       "authors": [
         "Karl-Johan Alm",
@@ -15936,7 +15982,7 @@
       "tags": [
         "BIP",
         "Applications",
-        "Complete"
+        "Deployed"
       ],
       "sources": [
         {
@@ -15946,12 +15992,18 @@
         }
       ],
       "related": [],
-      "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "statusHistory": [
+        {
+          "date": "2026-12-06",
+          "status": "deployed",
+          "note": "Status observed as Deployed in bitcoin/bips."
+        }
+      ],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "d8485d620e47e22e9402e195b152a6e5e6a7da12",
+        "upstreamSha": "d292480d231cf41c1f92bc4cce3d0ba24977dd5a",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0325.mediawiki"
       }
     },
@@ -16023,11 +16075,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "117d6c7b6363514723928655fed2aabf75f18dfc",
+        "upstreamSha": "6b3ac55a511944b79271feb0766b5e0ef888eb99",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki"
       }
     },
@@ -16218,6 +16270,46 @@
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0332.md",
         "generatedAt": "2026-10-13T00:08:19.961321Z",
         "needsReview": false
+      }
+    },
+    {
+      "id": "code.bip.333",
+      "number": 333,
+      "language": "en",
+      "title": "BIP324 One-Byte Message Type ID Alias Assignment",
+      "summary": "BIP 333 introduces the 'set324alias' message, allowing peers using BIP-324 encrypted transport to dynamically assign one-byte IDs to 12-byte ASCII message types to reduce bandwidth usage.",
+      "status": "draft",
+      "category": "peer-services",
+      "authors": [
+        "Anthony Towns"
+      ],
+      "createdAt": "2026-10-28",
+      "summaryMarkdown": "BIP 333 introduces the `set324alias` message, allowing peers using [BIP-324](https://github.com/bitcoin/bips/blob/master/bip-0324.mediawiki) encrypted transport to dynamically assign one-byte IDs to 12-byte ASCII message types. This mechanism enables nodes to optimize bandwidth for frequently sent messages without requiring global coordination.",
+      "impactMarkdown": "The proposal allows for more flexible peer-to-peer communication by enabling runtime alias assignment. It requires support for [BIP-434](https://github.com/bitcoin/bips/blob/master/bip-0434.md) feature advertisement to negotiate the capability.",
+      "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0333.md",
+      "tags": [
+        "BIP",
+        "Peer Services",
+        "Draft"
+      ],
+      "sources": [
+        {
+          "title": "BIP 333",
+          "url": "https://github.com/bitcoin/bips/blob/master/bip-0333.md",
+          "author": "Bitcoin BIPs"
+        }
+      ],
+      "related": [],
+      "statusHistory": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "f1c4c07a3337d0fb9a943c0cb936775a7de81696",
+        "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0333.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
       }
     },
     {
@@ -16711,11 +16803,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "8acc839867639c780621dc11aa401b0b181d69cb",
+        "upstreamSha": "499b0d312fed313e4e6ee4bd190af26be64045c7",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0350.mediawiki"
       }
     },
@@ -16794,11 +16886,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "a369555d831ae5b409eb5dfa8f12d17851703fef",
+        "upstreamSha": "aa399bcd2bfa54fd9c9a00b1277b17a8f4b9ec55",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki"
       }
     },
@@ -16871,11 +16963,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "796aa4f25c9b6706470dc71c64a33416324c8318",
+        "upstreamSha": "5192129f2d72514b86aabfe0da55fadcdb711fce",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki"
       }
     },
@@ -17061,11 +17153,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "bf490d69977d74a4d788edccf2eaece12d4bfc6a",
+        "upstreamSha": "caea786579817202f9a9f6816ea2cd897c1e2710",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0373.mediawiki"
       }
     },
@@ -17100,11 +17192,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "7e3bdffbf0a8787293a094388cc7d32082a0f40e",
+        "upstreamSha": "e76df3baf7a899eb447d060abf075521acfe55ee",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0374.mediawiki"
       }
     },
@@ -17139,11 +17231,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "28c0a3cf39bc39ce37bc063dcc0893c87c22dc2d",
+        "upstreamSha": "b663449f589044a1911c28b88f6adeab03c27638",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0375.mediawiki"
       }
     },
@@ -17190,7 +17282,7 @@
       "language": "en",
       "title": "Miniscript",
       "summary": "Defines Miniscript, a language for writing Bitcoin Scripts in a structured, analyzable way.",
-      "status": "draft",
+      "status": "deployed",
       "category": "applications",
       "authors": [
         "Pieter Wuille",
@@ -17206,7 +17298,7 @@
       "tags": [
         "BIP",
         "Applications",
-        "Draft"
+        "Deployed"
       ],
       "sources": [
         {
@@ -17216,12 +17308,18 @@
         }
       ],
       "related": [],
-      "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "statusHistory": [
+        {
+          "date": "2026-12-06",
+          "status": "deployed",
+          "note": "Status observed as Deployed in bitcoin/bips."
+        }
+      ],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "cace8f859aa643f02c105e319d39e3b773fb60dd",
+        "upstreamSha": "ce3baa7171fa57edd617dc2a94c3a2f03191fb70",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0379.md"
       }
     },
@@ -17255,11 +17353,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "88fd273a186a916a04ae3f3f48c2ba05396db494",
+        "upstreamSha": "08653230dca7723a023ced20c0ed783eac302eb3",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0380.mediawiki"
       }
     },
@@ -17572,7 +17670,7 @@
       "language": "en",
       "title": "Multipath Descriptor Key Expressions",
       "summary": "Defines multipath descriptor key expressions for deriving multiple paths from the same seed.",
-      "status": "draft",
+      "status": "deployed",
       "category": "applications",
       "authors": [
         "Ava Chow"
@@ -17584,7 +17682,7 @@
       "tags": [
         "BIP",
         "Applications",
-        "Draft"
+        "Deployed"
       ],
       "sources": [
         {
@@ -17594,12 +17692,18 @@
         }
       ],
       "related": [],
-      "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "statusHistory": [
+        {
+          "date": "2026-12-06",
+          "status": "deployed",
+          "note": "Status observed as Deployed in bitcoin/bips."
+        }
+      ],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "88eb87140b3994f24dbe8fd4f16faf2ecb95a99c",
+        "upstreamSha": "c152d87393ac98b5b297cc3706e86c3cf903aa5b",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0389.mediawiki"
       }
     },
@@ -17706,11 +17810,11 @@
       ],
       "related": [],
       "statusHistory": [],
-      "updatedAt": "2026-06-20T07:10:41.226435Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "c1424bfdd23263ec26cc9f90cfc755d3ed92252e",
+        "upstreamSha": "2da1392b8e0b6a2381c1c1f550ef265ccacd8151",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0392.mediawiki"
       }
     },
@@ -17749,6 +17853,46 @@
         "needsReview": false,
         "upstreamSha": "f3a338b71d44acad69504e06bf0b53c251c9703d",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0393.mediawiki"
+      }
+    },
+    {
+      "id": "code.bip.394",
+      "number": 394,
+      "language": "en",
+      "title": "rawtr() Output Script Descriptors",
+      "summary": "BIP 394 defines the rawtr() output script descriptor, which allows for the representation of Pay-to-Taproot (P2TR) outputs using only the output key, without requiring an internal key or script tree.",
+      "status": "deployed",
+      "category": "applications",
+      "authors": [
+        "jeanpablojp"
+      ],
+      "createdAt": "2026-09-09",
+      "summaryMarkdown": "BIP 394 specifies the `rawtr()` output script descriptor. Unlike the standard `tr()` descriptor, `rawtr()` represents a Pay-to-Taproot (P2TR) output by its output key directly, omitting the internal key and script tree structure. This is useful for outputs where the internal structure is unknown, private, or provided by a third party.",
+      "impactMarkdown": "The `rawtr()` descriptor provides a standardized way to represent P2TR outputs when the internal spending tree is not disclosed or relevant. It ensures interoperability for software that needs to handle P2TR outputs without needing to reconstruct or verify the underlying taproot tree structure.",
+      "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0394.mediawiki",
+      "tags": [
+        "BIP",
+        "Applications",
+        "Deployed"
+      ],
+      "sources": [
+        {
+          "title": "BIP 394",
+          "url": "https://github.com/bitcoin/bips/blob/master/bip-0394.mediawiki",
+          "author": "Bitcoin BIPs"
+        }
+      ],
+      "related": [],
+      "statusHistory": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "8b46cd20f1607171de6e781b536127295a3022f8",
+        "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0394.mediawiki",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
       }
     },
     {
@@ -17794,7 +17938,7 @@
       "language": "en",
       "title": "Pay to Anchor (P2A)",
       "summary": "Defines Pay-to-Anchor (P2A), a transaction output type for CPFP fee bumping in Lightning Network and other L2 protocols.",
-      "status": "draft",
+      "status": "deployed",
       "category": "applications",
       "authors": [
         "Gregory Sanders"
@@ -17806,7 +17950,7 @@
       "tags": [
         "BIP",
         "Applications",
-        "Draft"
+        "Deployed"
       ],
       "sources": [
         {
@@ -17816,12 +17960,18 @@
         }
       ],
       "related": [],
-      "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "statusHistory": [
+        {
+          "date": "2026-12-06",
+          "status": "deployed",
+          "note": "Status observed as Deployed in bitcoin/bips."
+        }
+      ],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
         "needsReview": false,
-        "upstreamSha": "ad7c8aaf78099a4d7fab6c8c50bfea5f27404bc6",
+        "upstreamSha": "2a37eb108ea6c429dda3209b1525b8d2c9fd2212",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0433.mediawiki"
       }
     },
@@ -18211,12 +18361,134 @@
       }
     },
     {
+      "id": "code.bip.458",
+      "number": 458,
+      "language": "en",
+      "title": "Half-Aggregation of BIP 340 Signatures",
+      "summary": "BIP 458 specifies a non-interactive method for aggregating multiple BIP 340 (Schnorr) signatures into a single, smaller aggregate signature.",
+      "status": "draft",
+      "category": "applications",
+      "authors": [
+        "Tim Ruffing",
+        "Jonas Nick",
+        "Fabian Jahr"
+      ],
+      "createdAt": "2026-07-02",
+      "summaryMarkdown": "BIP 458 introduces **half-aggregation**, a non-interactive cryptographic process that compresses multiple BIP 340 signatures into a single aggregate signature. This scheme reduces the total signature size from 64 bytes per signature to approximately 32 bytes per signature plus a 32-byte overhead, without requiring interaction between signers.",
+      "impactMarkdown": "The primary impact is a reduction in data size for applications requiring the verification of multiple signatures. By aggregating signatures, the bandwidth and storage requirements for transaction data or protocol messages can be significantly lowered. The scheme is designed to be compatible with existing BIP 340 infrastructure.",
+      "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0458.mediawiki",
+      "tags": [
+        "BIP",
+        "Applications",
+        "Draft"
+      ],
+      "sources": [
+        {
+          "title": "BIP 458",
+          "url": "https://github.com/bitcoin/bips/blob/master/bip-0458.mediawiki",
+          "author": "Bitcoin BIPs"
+        }
+      ],
+      "related": [],
+      "statusHistory": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "c791930a9bca03878bf5b4718ec0c7601f52fdd7",
+        "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0458.mediawiki",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "code.bip.459",
+      "number": 459,
+      "language": "en",
+      "title": "DahLIAS fully aggregated signatures for secp256k1",
+      "summary": "BIP 459 specifies DahLIAS, an interactive aggregate signature scheme for secp256k1 that enables multiple signers to produce a single 64-byte Schnorr signature.",
+      "status": "draft",
+      "category": "applications",
+      "authors": [
+        "Fabian Jahr"
+      ],
+      "createdAt": "2026-07-10",
+      "summaryMarkdown": "BIP 459 introduces **DahLIAS**, an interactive aggregate signature scheme for the secp256k1 curve. It allows a group of signers to produce a single, constant-size 64-byte Schnorr signature for a collection of public key and message pairs, regardless of the number of participants.",
+      "impactMarkdown": "The scheme aims to reduce transaction size and verification costs, particularly for complex transactions like CoinJoins, PayJoins, and consolidations. It requires an interactive, two-round protocol between signers and a coordinator, making it unsuitable for non-cooperative scenarios.",
+      "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0459.mediawiki",
+      "tags": [
+        "BIP",
+        "Applications",
+        "Draft"
+      ],
+      "sources": [
+        {
+          "title": "BIP 459",
+          "url": "https://github.com/bitcoin/bips/blob/master/bip-0459.mediawiki",
+          "author": "Bitcoin BIPs"
+        }
+      ],
+      "related": [],
+      "statusHistory": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "ebcfba4e2b86f136a464247814a795e25ea4bdae",
+        "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0459.mediawiki",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "code.bip.460",
+      "number": 460,
+      "language": "en",
+      "title": "CISA for Taproot Key Path Spends in SegWit v2",
+      "summary": "BIP 460 proposes Cross-Input Signature Aggregation (CISA) for Bitcoin transactions using a new witness version (v2) to reduce transaction size and fees for Taproot key path spends.",
+      "status": "draft",
+      "category": "consensus",
+      "authors": [
+        "Fabian Jahr"
+      ],
+      "createdAt": "2026-07-28",
+      "summaryMarkdown": "BIP 460 introduces **witness version 2**, enabling **Cross-Input Signature Aggregation (CISA)** for Taproot key path spends. It defines two aggregation schemes: **half-aggregation** (non-interactive) and **full-aggregation** (interactive). By aggregating signatures, the proposal aims to reduce transaction weight and fees, particularly for batching, CoinJoin, and PayJoin transactions.",
+      "impactMarkdown": "If implemented, this proposal would allow for significantly smaller transaction sizes when multiple witness v2 inputs are spent in a single transaction. It provides a mechanism for users to opt-out of aggregation, maintaining compatibility with existing protocols that require specific signature structures.",
+      "officialUrl": "https://github.com/bitcoin/bips/blob/master/bip-0460.mediawiki",
+      "tags": [
+        "BIP",
+        "Consensus",
+        "Draft"
+      ],
+      "sources": [
+        {
+          "title": "BIP 460",
+          "url": "https://github.com/bitcoin/bips/blob/master/bip-0460.mediawiki",
+          "author": "Bitcoin BIPs"
+        }
+      ],
+      "related": [],
+      "statusHistory": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "cdcaf1bd3064dba9eaf3ddb72086b7c81c8d511a",
+        "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0460.mediawiki",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
       "id": "code.bip.461",
       "number": 461,
       "language": "en",
       "title": "Deterministic ECDSA Signatures",
       "summary": "BIP 461 specifies a deterministic ECDSA signing algorithm that uses low-r grinding and low-s normalization to produce signatures with a maximum DER-encoded size of 70 bytes.",
-      "status": "draft",
+      "status": "complete",
       "category": "applications",
       "authors": [
         "Liam Gilligan"
@@ -18228,7 +18500,7 @@
       "tags": [
         "BIP",
         "Applications",
-        "Draft"
+        "Complete"
       ],
       "sources": [
         {
@@ -18238,11 +18510,17 @@
         }
       ],
       "related": [],
-      "statusHistory": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "statusHistory": [
+        {
+          "date": "2026-12-06",
+          "status": "complete",
+          "note": "Status observed as Complete in bitcoin/bips."
+        }
+      ],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
-        "upstreamSha": "608e0939354b1e994aa7ec62ae435b6868d6a716",
+        "upstreamSha": "ff0e00141b7e3c29d14b4d2dcae84eb203136e85",
         "upstreamUrl": "https://github.com/bitcoin/bips/blob/master/bip-0461.md",
         "generatedAt": "2026-10-13T00:08:19.961321Z",
         "needsReview": false
@@ -18250,6 +18528,129 @@
     }
   ],
   "changelogs": [
+    {
+      "id": "release.bitcoin-core.32.1",
+      "slug": "bitcoin-core-32-1",
+      "language": "en",
+      "project": "bitcoin-core",
+      "version": "32.1",
+      "title": "Bitcoin Core 32.1",
+      "summary": "Bitcoin Core 32.1 is a major release featuring network performance improvements, enhanced fee estimation, and updated RPC functionality.",
+      "releasedAt": "2026-10-28",
+      "importance": "minor",
+      "userImpactMarkdown": "Upgrading to 32.1 provides access to a more responsive fee estimation model and better handling of high transaction volume. Users relying on specific RPC fields or deprecated configuration options should review the release notes to ensure compatibility, as several fields have been removed or deprecated.",
+      "technicalChangesMarkdown": "Key technical changes include: \n- **Network:** Global transaction relay backlog, increased default `-maxconnections` to 200, and improved Tor hidden service security.\n- **Fee Estimation:** `estimatesmartfee` now combines block policy and mempool-based estimators.\n- **RPCs:** Added `exportasmap` and `getopenrpcinfo`; updated PSBT defaults to version 2; added `vsize_adjusted` and `vsize_bip141` fields to mempool RPCs.\n- **Deprecations:** Removal of `bip125-replaceable` and `fullrbf` keys (unless explicitly enabled via `-deprecatedrpc`), and deprecation of `-walletrbf`.",
+      "officialUrl": "https://bitcoincore.org/en/releases/32.1/",
+      "tags": [
+        "Bitcoin Core",
+        "Release"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin Core 32.1 release notes",
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-32.1.md",
+          "author": "Bitcoin Core"
+        },
+        {
+          "title": "Bitcoin Core 32.1",
+          "url": "https://bitcoincore.org/en/releases/32.1/",
+          "author": "Bitcoin Core"
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "9644d7634c5a542090b1077442d0c8030d6631fb",
+        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-32.1.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "release.bitcoin-core.31.3",
+      "slug": "bitcoin-core-31-3",
+      "language": "en",
+      "project": "bitcoin-core",
+      "version": "31.3",
+      "title": "Bitcoin Core 31.3",
+      "summary": "Bitcoin Core 31.3 is a maintenance release providing bug fixes, performance improvements, and updated translations.",
+      "releasedAt": "2026-11-20",
+      "importance": "minor",
+      "userImpactMarkdown": "Users are encouraged to upgrade to benefit from general stability and performance improvements. No breaking changes or mandatory protocol migrations are introduced in this version.",
+      "technicalChangesMarkdown": "The release includes a networking optimization in `net_processing` to process unique transaction inventory (INV) messages only (PR #35878) and updates to CI runner selection and Docker buildkit caching (PR #35441, #35571).",
+      "officialUrl": "https://bitcoincore.org/en/releases/31.3/",
+      "tags": [
+        "Bitcoin Core",
+        "Release"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin Core 31.3 release notes",
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.3.md",
+          "author": "Bitcoin Core"
+        },
+        {
+          "title": "Bitcoin Core 31.3",
+          "url": "https://bitcoincore.org/en/releases/31.3/",
+          "author": "Bitcoin Core"
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "fd4038fed45a307d1507a9ead8d2a829aabcb1bd",
+        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.3.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "release.bitcoin-core.31.2",
+      "slug": "bitcoin-core-31-2",
+      "language": "en",
+      "project": "bitcoin-core",
+      "version": "31.2",
+      "title": "Bitcoin Core 31.2",
+      "summary": "Bitcoin Core 31.2 is a maintenance release providing bug fixes, performance improvements, and updated translations.",
+      "releasedAt": "2026-10-28",
+      "importance": "minor",
+      "userImpactMarkdown": "Users utilizing the `-privatebroadcast` feature should note that the submission queue is now capped at 10,000 entries. If the queue reaches this limit, new transaction submissions will be rejected until existing entries are cleared via the `abortprivatebroadcast` RPC.",
+      "technicalChangesMarkdown": "Key technical changes include: 1) BIP 323 implementation: bits 5-28 are now ignored for soft fork signaling to reserve extra nonce space. 2) Private broadcast: The submission queue is capped at 10,000 entries, and a new `RPC_LIMIT_EXCEEDED` error code has been introduced. 3) Networking: Updated embedded asmap, improved IPv6 documentation range handling, and refined timeout enforcement for paused peers.",
+      "officialUrl": "https://bitcoincore.org/en/releases/31.2/",
+      "tags": [
+        "Bitcoin Core",
+        "Release"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin Core 31.2 release notes",
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.2.md",
+          "author": "Bitcoin Core"
+        },
+        {
+          "title": "Bitcoin Core 31.2",
+          "url": "https://bitcoincore.org/en/releases/31.2/",
+          "author": "Bitcoin Core"
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "40bf05ffc5769d6877433a1762ee9c1553bd5e53",
+        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.2.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
     {
       "id": "release.bitcoin-core.31.1",
       "slug": "bitcoin-core-31-1",
@@ -18326,6 +18727,88 @@
         "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-31.0.md",
         "generatedAt": "2026-10-13T00:08:19.961321Z",
         "needsReview": false
+      }
+    },
+    {
+      "id": "release.bitcoin-core.30.5",
+      "slug": "bitcoin-core-30-5",
+      "language": "en",
+      "project": "bitcoin-core",
+      "version": "30.5",
+      "title": "Bitcoin Core 30.5",
+      "summary": "Bitcoin Core 30.5 is a maintenance release providing bug fixes, performance improvements, and updated translations.",
+      "releasedAt": "2026-11-20",
+      "importance": "minor",
+      "userImpactMarkdown": "Users are encouraged to upgrade to benefit from general stability and performance improvements. No breaking changes or mandatory protocol upgrades are included.",
+      "technicalChangesMarkdown": "The release includes a network processing optimization in `net_processing` to handle unique transaction inventory (INV) messages only (PR #35878). Additionally, several CI infrastructure updates were implemented, including the use of `pycapnp 2.2.1` and improved GitHub caching mechanisms.",
+      "officialUrl": "https://bitcoincore.org/en/releases/30.5/",
+      "tags": [
+        "Bitcoin Core",
+        "Release"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin Core 30.5 release notes",
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.5.md",
+          "author": "Bitcoin Core"
+        },
+        {
+          "title": "Bitcoin Core 30.5",
+          "url": "https://bitcoincore.org/en/releases/30.5/",
+          "author": "Bitcoin Core"
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "955614dfb80d9b589631d0090823093f9036d896",
+        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.5.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "release.bitcoin-core.30.4",
+      "slug": "bitcoin-core-30-4",
+      "language": "en",
+      "project": "bitcoin-core",
+      "version": "30.4",
+      "title": "Bitcoin Core 30.4",
+      "summary": "Bitcoin Core 30.4 is a maintenance release providing bug fixes, performance improvements, and updated translations.",
+      "releasedAt": "2026-10-28",
+      "importance": "minor",
+      "userImpactMarkdown": "Users are encouraged to upgrade to benefit from general stability and performance improvements. No breaking changes to wallet functionality or node operation are introduced.",
+      "technicalChangesMarkdown": "Key technical changes include: implementation of BIP 323 to ignore version bits 5-28 for soft fork signaling; P2P improvements including assuming v2transport for addresses from seeds; network stack refinements for socket monitoring and send timeouts; and refactoring of flatfile position storage to use 64-bit integers.",
+      "officialUrl": "https://bitcoincore.org/en/releases/30.4/",
+      "tags": [
+        "Bitcoin Core",
+        "Release"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin Core 30.4 release notes",
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.4.md",
+          "author": "Bitcoin Core"
+        },
+        {
+          "title": "Bitcoin Core 30.4",
+          "url": "https://bitcoincore.org/en/releases/30.4/",
+          "author": "Bitcoin Core"
+        }
+      ],
+      "related": [],
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
+      "automation": {
+        "source": "sync_code_content.dart",
+        "upstreamSha": "0097f16804e0ba8d476ac961f25747408b882503",
+        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-30.4.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
       }
     },
     {
@@ -18485,237 +18968,44 @@
       }
     },
     {
-      "id": "release.bitcoin-core.29.4",
-      "slug": "bitcoin-core-29-4",
+      "id": "release.bitcoin-core.29.5",
+      "slug": "bitcoin-core-29-5",
       "language": "en",
       "project": "bitcoin-core",
-      "version": "29.4",
-      "title": "Bitcoin Core 29.4",
-      "summary": "Bitcoin Core 29.4 is a maintenance release that addresses a chainstate database performance issue, includes various bug fixes, and updates documentation.",
-      "releasedAt": "2026-07-10",
+      "version": "29.5",
+      "title": "Bitcoin Core 29.5",
+      "summary": "Bitcoin Core 29.5 is a maintenance release providing bug fixes, performance improvements, and updated documentation.",
+      "releasedAt": "2026-10-28",
       "importance": "minor",
-      "userImpactMarkdown": "Users are encouraged to upgrade to benefit from improved disk performance and general stability fixes. Changes focus on chainstate I/O, wallet input estimation and build fixes.",
-      "technicalChangesMarkdown": "Key technical changes include:\n- **Validation:** Fixed an issue causing excessive chainstate database rewrites by implementing regular compaction (#35465) and corrected the lifetime of precomputed transaction data (#35209).\n- **LevelDB:** Disabled seek compaction (bitcoin-core/leveldb#61).\n- **Wallet:** Updated input size estimation to use outpoints (#35228).\n- **Build/CI:** Migrated away from deprecated SQLite3 targets in CMake (#34848) and updated CI infrastructure.",
-      "officialUrl": "https://bitcoincore.org/en/releases/29.4/",
+      "userImpactMarkdown": "Users are encouraged to upgrade to benefit from improved stability and performance. Standard upgrade procedures apply.",
+      "technicalChangesMarkdown": "Key technical updates include: P2P changes such as assuming v2transport for seed addresses and removing a DNS seed; network improvements to socket exception monitoring and paused peer timeout enforcement; refactoring of flatfile position storage to 64-bit integers; and documentation updates for BIP 433 (Pay to Anchor) and BIP 461 (Deterministic ECDSA signatures).",
+      "officialUrl": "https://bitcoincore.org/en/releases/29.5/",
       "tags": [
         "Bitcoin Core",
         "Release"
       ],
       "sources": [
         {
-          "title": "Bitcoin Core 29.4 release notes",
-          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.4.md",
+          "title": "Bitcoin Core 29.5 release notes",
+          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.5.md",
           "author": "Bitcoin Core"
         },
         {
-          "title": "Bitcoin Core 29.4",
-          "url": "https://bitcoincore.org/en/releases/29.4/",
+          "title": "Bitcoin Core 29.5",
+          "url": "https://bitcoincore.org/en/releases/29.5/",
           "author": "Bitcoin Core"
         }
       ],
       "related": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
+      "updatedAt": "2026-12-06T12:00:41.280576Z",
       "automation": {
         "source": "sync_code_content.dart",
-        "upstreamSha": "3ff905db0573e4d96721766e63bf692b212cb86a",
-        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.4.md",
-        "generatedAt": "2026-10-13T00:08:19.961321Z",
-        "needsReview": false
-      }
-    },
-    {
-      "id": "release.bitcoin-core.29.3",
-      "slug": "bitcoin-core-29-3",
-      "language": "en",
-      "project": "bitcoin-core",
-      "version": "29.3",
-      "title": "Bitcoin Core 29.3",
-      "summary": "Bitcoin Core 29.3 is a maintenance release providing bug fixes, performance improvements, and updated translations.",
-      "releasedAt": "2026-02-11",
-      "importance": "minor",
-      "userImpactMarkdown": "Users are encouraged to upgrade to benefit from improved wallet migration stability and general bug fixes. Changes focus on wallet migration fixes, sighash caching and peer handling. Standard upgrade procedures apply.",
-      "technicalChangesMarkdown": "### Validation & Mining\n- **Sighash Caching:** Introduced a per-txin sighash midstate cache for legacy, P2SH, and SegWitv0 scripts.\n- **Witness Stripping:** Improved detection of witness stripping without requiring redundant script checks.\n- **Mining Fix:** Resolved an unsigned integer overflow in `addPackageTxs`.\n\n### Wallet\n- **Migration Fixes:** Addressed failures in unnamed legacy wallet migrations and `createfromdump` operations.\n- **Watch-only:** Prevented the creation of spendable wallets from watch-only legacy wallets.\n- **Anchor Outputs:** Added identification for transactions spending 0-value outputs and improved anchor output testing.\n\n### P2P & Networking\n- **Peer Punishment:** Modified validation logic to stop punishing peers for consensus-invalid transactions.\n- **DNS Seeds:** Removed `dnsseed.bitcoin.dashjr-list-of-p2p-nodes.us` from chainparams.",
-      "officialUrl": "https://bitcoincore.org/en/releases/29.3/",
-      "tags": [
-        "Bitcoin Core",
-        "Release"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin Core 29.3 release notes",
-          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.3.md",
-          "author": "Bitcoin Core"
-        },
-        {
-          "title": "Bitcoin Core 29.3",
-          "url": "https://bitcoincore.org/en/releases/29.3/",
-          "author": "Bitcoin Core"
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
-      "automation": {
-        "source": "sync_code_content.dart",
-        "upstreamSha": "98713c6ceaa407bc58fb92bffb25dc73a0881082",
-        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.3.md",
-        "generatedAt": "2026-10-13T00:08:19.961321Z",
-        "needsReview": false
-      }
-    },
-    {
-      "id": "release.bitcoin-core.29.2",
-      "slug": "bitcoin-core-29-2",
-      "language": "en",
-      "project": "bitcoin-core",
-      "version": "29.2",
-      "title": "Bitcoin Core 29.2",
-      "summary": "Bitcoin Core 29.2 is a maintenance release that includes various bug fixes, performance improvements, and updated translations.",
-      "releasedAt": "2025-10-14",
-      "importance": "minor",
-      "userImpactMarkdown": "Users should follow standard upgrade procedures by shutting down the current instance before replacing the binaries. Old wallet versions of Bitcoin Core are generally supported.",
-      "technicalChangesMarkdown": "### P2P\n- Added witness mutation checks within `FillBlock`.\n- Added a check for empty headers before calling `FillBlock`.\n- Whitelist permissions are no longer applied to onion inbound connections.\n\n### Mempool\n- TRUC (Topologically Restricted Until Confirmation) checks are no longer enforced during chain reorganizations.\n\n### RPC\n- Fixed an issue where `getblock` (with header-only requests) returned the target for the chain tip.\n\n### Miscellaneous\n- Fixed benchmark CSV output formatting.\n- Resolved a GCC compilation issue related to systemtap.\n- Fixed macOS deployment issues occurring when translations are absent.",
-      "officialUrl": "https://bitcoincore.org/en/releases/29.2/",
-      "tags": [
-        "Bitcoin Core",
-        "Release"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin Core 29.2 release notes",
-          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.2.md",
-          "author": "Bitcoin Core"
-        },
-        {
-          "title": "Bitcoin Core 29.2",
-          "url": "https://bitcoincore.org/en/releases/29.2/",
-          "author": "Bitcoin Core"
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
-      "automation": {
-        "source": "sync_code_content.dart",
-        "upstreamSha": "b981b8a7f54609be828167e5ce551a1689ac148d",
-        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.2.md",
-        "generatedAt": "2026-10-13T00:08:19.961321Z",
-        "needsReview": false
-      }
-    },
-    {
-      "id": "release.bitcoin-core.29.1",
-      "slug": "bitcoin-core-29-1",
-      "language": "en",
-      "project": "bitcoin-core",
-      "version": "29.1",
-      "title": "Bitcoin Core 29.1",
-      "summary": "Bitcoin Core 29.1 is a maintenance release providing bug fixes, performance improvements, and updated translations.",
-      "releasedAt": "2025-09-05",
-      "importance": "minor",
-      "userImpactMarkdown": "### Mempool Policy Changes\n- **Feerate Defaults:** The default minimum block feerate (`-blockmintxfee`), minimum relay feerate (`-minrelaytxfee`), and incremental relay feerate (`-incrementalrelayfee`) have been lowered: `-blockmintxfee` to 1 sat/kvB, `-minrelaytxfee` and `-incrementalrelayfee` to 100 sat/kvB.\n- **Note:** These are default settings. Transactions created with lower fees are not guaranteed to propagate or confirm unless these defaults are widely adopted across the network.\n\n### Logging\n- **Rate Limiting:** Unconditional logging (info, warning, error) is now rate-limited to 1MiB per hour per source location to prevent excessive disk usage.\n\n### System Constraints\n- **32-bit Systems:** Startup parameters `-maxmempool` and `-dbcache` are now capped at 500MB and 1GiB, respectively, to improve stability on 32-bit architectures.",
-      "technicalChangesMarkdown": "### Mempool Policy\n- **Legacy SigOp Limit:** A limit of 2500 legacy signature operations per standard transaction has been introduced to prepare for potential future BIP54 deployment.\n- **Pathological Transactions:** Policy changes now mark transactions packed with excessive legacy sigops as non-standard.\n\n### RPC\n- **`dumptxoutset`:** The `type` parameter is now mandatory. Users should specify `latest` to maintain previous behavior.\n\n### Logging\n- **Source Locations:** When `-logsourcelocations` is enabled, log output now includes the full function signature instead of just the function name.\n\n### Build and Infrastructure\n- **32-bit Caps:** Added hard caps for memory-intensive settings on 32-bit systems.\n- **Build System:** Various improvements to CMake configurations and dependency management, including updated support for BSD and OpenBSD environments.",
-      "officialUrl": "https://bitcoincore.org/en/releases/29.1/",
-      "tags": [
-        "Bitcoin Core",
-        "Release"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin Core 29.1 release notes",
-          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.1.md",
-          "author": "Bitcoin Core"
-        },
-        {
-          "title": "Bitcoin Core 29.1",
-          "url": "https://bitcoincore.org/en/releases/29.1/",
-          "author": "Bitcoin Core"
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
-      "automation": {
-        "source": "sync_code_content.dart",
-        "upstreamSha": "2c66622795e5c15a07070c871d4c6e3af96615fc",
-        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.1.md",
-        "generatedAt": "2026-10-13T00:08:19.961321Z",
-        "needsReview": false
-      }
-    },
-    {
-      "id": "release.bitcoin-core.29.0",
-      "slug": "bitcoin-core-29-0",
-      "language": "en",
-      "project": "bitcoin-core",
-      "version": "29.0",
-      "title": "Bitcoin Core 29.0",
-      "summary": "Bitcoin Core 29.0 is a major release featuring the migration of the build system to CMake, the removal of UPnP support in favor of a built-in NAT-PMP/PCP implementation, the removal of the mempoolfullrbf configuration option, and various RPC and performance improvements.",
-      "releasedAt": "2025-04-15",
-      "importance": "major",
-      "userImpactMarkdown": "### For Users\n- **Configuration:** If you previously relied on UPnP, you should switch to `-natpmp`.\n- **Tor Users:** If you use a custom `-port`, the default onion listening port is now derived as `port + 1`. You may need to update your `torrc` configuration.\n- **Performance:** The default values for `-rpcthreads` and `-rpcworkqueue` have been increased (`-rpcthreads` 4 to 16, `-rpcworkqueue` 16 to 64).\n- **Upgrading:** As with all major releases, ensure your node is fully shut down before upgrading. Review the release notes if you use custom startup parameters.",
-      "technicalChangesMarkdown": "### Technical Highlights\n- **Build System:** The project now uses CMake (min version 3.22). In-source builds are prohibited.\n- **P2P:** Orphan transaction handling is improved by attempting to download missing parents from all announcing peers.\n- **Mining:** Introduced 'Ephemeral Dust' to allow zero-fee transactions containing a single dust output, provided they are spent within the same package.\n- **RPCs:** `getblocktemplate` now accounts for BIP94 (timewarp fix) in its curtime and mintime fields during potential softfork activation.\n- **Utilities:** Added `utxo_to_sqlite.py` to convert `dumptxoutset` snapshots into SQLite3 databases.",
-      "officialUrl": "https://bitcoincore.org/en/releases/29.0/",
-      "tags": [
-        "Bitcoin Core",
-        "Release"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin Core 29.0 release notes",
-          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.0.md",
-          "author": "Bitcoin Core"
-        },
-        {
-          "title": "Bitcoin Core 29.0",
-          "url": "https://bitcoincore.org/en/releases/29.0/",
-          "author": "Bitcoin Core"
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
-      "automation": {
-        "source": "sync_code_content.dart",
-        "upstreamSha": "582cc7e885fb2c5af7b79fc8799a3c95df764f2a",
-        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.0.md",
-        "generatedAt": "2026-10-13T00:08:19.961321Z",
-        "needsReview": false
-      }
-    },
-    {
-      "id": "release.bitcoin-core.28.4",
-      "slug": "bitcoin-core-28-4",
-      "language": "en",
-      "project": "bitcoin-core",
-      "version": "28.4",
-      "title": "Bitcoin Core 28.4",
-      "summary": "Bitcoin Core 28.4 is a maintenance release that includes bug fixes for wallet migration and wallettool, updates to P2P chain parameters, and various build and CI improvements.",
-      "releasedAt": "2026-04-06",
-      "importance": "minor",
-      "userImpactMarkdown": "Users may experience improved reliability when migrating legacy wallets or using `wallettool`.",
-      "technicalChangesMarkdown": "### Wallet\n- Fixed a failure in unnamed legacy wallet migration (#34156).\n- Resolved a `wallettool` issue causing unintended `walletsdir` deletion during `createfromdump` (#34215).\n- Addressed backport bugs related to wallet testing and migration cleanup (#34226, #34370).\n\n### P2P\n- Removed a specific DNS seed from chain parameters (#33723).\n\n### Build and CI\n- Updated `osslsigncode` tests in Guix (#34227).\n- Updated GitHub Actions versions and migrated to the `macos-14` image (#34344, #34463).\n- Removed third-party JavaScript dependencies from Windows DLL CI jobs (#32513).",
-      "officialUrl": "https://bitcoincore.org/en/releases/28.4/",
-      "tags": [
-        "Bitcoin Core",
-        "Release"
-      ],
-      "sources": [
-        {
-          "title": "Bitcoin Core 28.4 release notes",
-          "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-28.4.md",
-          "author": "Bitcoin Core"
-        },
-        {
-          "title": "Bitcoin Core 28.4",
-          "url": "https://bitcoincore.org/en/releases/28.4/",
-          "author": "Bitcoin Core"
-        }
-      ],
-      "related": [],
-      "updatedAt": "2026-10-13T00:08:19.961321Z",
-      "automation": {
-        "source": "sync_code_content.dart",
-        "upstreamSha": "b6af01a4b742e9bb77d95891025950ff521ee273",
-        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-28.4.md",
-        "generatedAt": "2026-10-13T00:08:19.961321Z",
-        "needsReview": false
+        "upstreamSha": "420cf0190aa72d1547b0eea412fa7738ae423569",
+        "upstreamUrl": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-29.5.md",
+        "aiModel": "gemini-3.1-flash-lite",
+        "aiPromptVersion": "code-sync-v1",
+        "generatedAt": "2026-12-06T12:00:41.280576Z",
+        "needsReview": true
       }
     }
   ],
